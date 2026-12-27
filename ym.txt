@@ -173,3 +173,27 @@ visitlondon.com:443#欧洲域名 | 英国伦敦旅游
 english-heritage.org.uk:443#欧洲域名 | 英国英格兰遗产委员会
 britishmuseum.org:443#欧洲域名 | 英国大英博物馆
 economist.com:443#欧洲域名 | 英国经济学人
+
+# 其它
+ln.edu.hk:443#教育域名 | 岭南大学
+www.ntu.edu.sg:443#教育域名 | 南洋理工
+www.ox.ac.uk:443#教育域名 | 牛津大学
+columbia.edu:443#教育域名 | 哥伦比亚
+www.udacity.com:443#教育域名 | Udacity
+for.edu.sg:443#教育域名 | ForEduSG
+www.researchgate.net:443#教育域名 | ResearchGate
+saas.sin.fan:443#大佬维护 | MIYU
+cloudflare.182682.xyz:443#大佬维护 | WeTest
+skk.moe:443#大佬维护 | Sukka
+bestcf.030101.xyz:443#大佬维护 | MingYu
+cf.877774.xyz:443#大佬维护 | QMS
+yg1.ygkkk.dpdns.org:443#大佬维护 | YGKKK
+cf.090227.xyz:443#大佬维护 | CMLiu
+cf.3666888.xyz:443#大佬维护 | HuTao
+cf.tencentapp.cn:443#大佬维护 | KTFF
+ct.877774.xyz:443#按运营商 | 电信QMS
+ct.cloudflare.byoip.top:443#按运营商 | 电信Byoip
+cu.877774.xyz:443#按运营商 | 联通QMS
+cu.cloudflare.byoip.top:443#按运营商 | 联通Byoip
+cmcc.877774.xyz:443#按运营商 | 移动QMS
+cm.cloudflare.byoip.top:443#按运营商 | 移动Byoip
