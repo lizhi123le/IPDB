@@ -1,0 +1,175 @@
+# 香港
+on.cc:443#亚洲域名 | 香港东网
+orientaldaily.on.cc:443#亚洲域名 | 香港东方日报
+hkej.com:443#亚洲域名 | 香港信报
+am730.com.hk:443#亚洲域名 | 香港am730
+singtao.com:443#亚洲域名 | 香港星岛日报
+lihkg.com:443#亚洲域名 | 香港连登
+discuss.com.hk:443#亚洲域名 | 香港讨论区
+uwants.com:443#亚洲域名 | 香港Uwants
+baby-kingdom.com:443#亚洲域名 | 香港亲王国
+elle.com.hk:443#亚洲域名 | 香港ELLE
+cosmopolitan.com.hk:443#亚洲域名 | 香港Cosmopolitan
+discoverhongkong.com:443#亚洲域名 | 香港旅游发展局
+topick.hket.com:443#亚洲域名 | 香港TOPick
+hkairport.com:443#亚洲域名 | 香港国际机场
+weekendhk.com:443#亚洲域名 | 香港新假期
+deliveroo.com.hk:443#亚洲域名 | 香港Deliveroo
+foodpanda.com.hk:443#亚洲域名 | 香港foodpanda
+sasa.com:443#亚洲域名 | 香港莎莎
+inmediahk.net:443#亚洲域名 | 香港独立媒体
+hkepc.com:443#亚洲域名 | 香港HKEPC
+
+# 日本
+zenn.dev:443#亚洲域名 | 日本Zenn
+peach.com:443#亚洲域名 | 日本乐桃航空
+moneyforward.com:443#亚洲域名 | 日本Money Forward
+booth.pm:443#亚洲域名 | 日本BOOTH
+fanbox.cc:443#亚洲域名 | 日本FANBOX
+waseda.jp:443#亚洲域名 | 日本早稻田大学
+kakaku.com:443#亚洲域名 | 日本价格.com
+visa.co.jp:443#亚洲域名 | 日本Visa
+mitsubishi-motors.co.jp:443#亚洲域名 | 日本三菱汽车
+edion.com:443#亚洲域名 | 日本EDION
+matsuyafoods.co.jp:443#亚洲域名 | 日本松屋
+tabelog.com:443#亚洲域名 | 日本食べログ
+jcom.co.jp:443#亚洲域名 | 日本J:COM
+gigazine.net:443#亚洲域名 | 日本GIGAZINE
+oricon.co.jp:443#亚洲域名 | 日本Oricon
+response.jp:443#亚洲域名 | 日本Response
+nazology.net:443#亚洲域名 | 日本Nazology
+tsite.jp:443#亚洲域名 | 日本Tサイト
+creema.net:443#亚洲域名 | 日本Creema
+japantimes.co.jp:443#亚洲域名 | 日本The Japan Times
+
+# 美国
+shopify.com:443#美洲域名 | 美国Shopify
+discord.com:443#美洲域名 | 美国Discord
+zoom.us:443#美洲域名 | 美国Zoom
+vimeo.com:443#美洲域名 | 美国Vimeo
+medium.com:443#美洲域名 | 美国Medium
+canva.com:443#美洲域名 | 美国Canva
+notion.so:443#美洲域名 | 美国Notion
+substack.com:443#美洲域名 | 美国Substack
+quora.com:443#美洲域名 | 美国Quora
+digitalocean.com:443#美洲域名 | 美国DigitalOcean
+namecheap.com:443#美洲域名 | 美国Namecheap
+cloudflare.com:443#美洲域名 | 美国Cloudflare
+coinbase.com:443#美洲域名 | 美国Coinbase
+paypal.com:443#美洲域名 | 美国PayPal
+kraken.com:443#美洲域名 | 美国Kraken
+stackoverflow.com:443#美洲域名 | 美国Stack Overflow
+stackexchange.com:443#美洲域名 | 美国Stack Exchange
+udemy.com:443#美洲域名 | 美国Udemy
+quizlet.com:443#美洲域名 | 美国Quizlet
+berkeley.edu:443#美洲域名 | 美国加州大学伯克利分校
+
+# 新加坡
+propertyguru.com.sg:443#亚洲域名 | 新加坡PropertyGuru
+foodpanda.sg:443#亚洲域名 | 新加坡foodpanda
+carousell.sg:443#亚洲域名 | 新加坡Carousell
+ntu.edu.sg:443#亚洲域名 | 新加坡南洋理工大学
+ica.gov.sg:443#亚洲域名 | 新加坡移民与关卡局
+go.gov.sg:443#亚洲域名 | 新加坡Gov.sg
+simba.sg:443#亚洲域名 | 新加坡SIMBA
+myrepublic.net:443#亚洲域名 | 新加坡MyRepublic
+viewqwest.com:443#亚洲域名 | 新加坡ViewQwest
+mothership.sg:443#亚洲域名 | 新加坡Mothership
+mustsharenews.com:443#亚洲域名 | 新加坡Must Share News
+vulcanpost.com:443#亚洲域名 | 新加坡Vulcan Post
+e27.co:443#亚洲域名 | 新加坡e27
+moneysmart.sg:443#亚洲域名 | 新加坡MoneySmart
+mandai.com:443#亚洲域名 | 新加坡万态保育集团
+rwsentosa.com:443#亚洲域名 | 新加坡圣淘沙名胜世界
+ikea.com.sg:443#亚洲域名 | 新加坡宜家
+decathlon.sg:443#亚洲域名 | 新加坡迪卡侬
+popular.com.sg:443#亚洲域名 | 新加坡大众书局
+kinokuniya.com.sg:443#亚洲域名 | 新加坡纪伊国屋书店
+
+# 台湾
+104.com.tw:443#亚洲域名 | 台湾104人力银行
+books.com.tw:443#亚洲域名 | 台湾博客来
+dcard.tw:443#亚洲域名 | 台湾Dcard
+bahamut.com.tw:443#亚洲域名 | 台湾巴哈姆特
+cw.com.tw:443#亚洲域名 | 台湾天下杂志
+chinatimes.com:443#亚洲域名 | 台湾中国时报
+ftv.com.tw:443#亚洲域名 | 台湾民视
+cathay.com.tw:443#亚洲域名 | 台湾国泰金控
+ubot.com.tw:443#亚洲域名 | 台湾联邦银行
+megabank.com.tw:443#亚洲域名 | 台湾兆丰银行
+linebank.com.tw:443#亚洲域名 | 台湾LINE Bank
+newebpay.com:443#亚洲域名 | 台湾绿界科技
+ruten.com.tw:443#亚洲域名 | 台湾露天拍卖
+popdaily.com.tw:443#亚洲域名 | 台湾波波黛莉
+upmedia.mg:443#亚洲域名 | 台湾上报
+ntnu.edu.tw:443#亚洲域名 | 台湾师范大学
+nycu.edu.tw:443#亚洲域名 | 台湾阳明交通大学
+taipei.gov.tw:443#亚洲域名 | 台湾台北市政府
+travel.taipei:443#亚洲域名 | 台湾台北旅游网
+icook.tw:443#亚洲域名 | 台湾iCook 爱料理
+
+# 韩国
+musinsa.com:443#亚洲域名 | 韩国MUSINSA
+thisisgame.com:443#亚洲域名 | 韩国THIS IS GAME
+todayhumor.co.kr:443#亚洲域名 | 韩国Todayhumor
+dogdrip.net:443#亚洲域名 | 韩国DogDrip
+kia.com:443#亚洲域名 | 韩国起亚汽车
+hanyang.ac.kr:443#亚洲域名 | 韩国汉阳大学
+lguplus.co.kr:443#亚洲域名 | 韩国LG U+
+namu.wiki:443#亚洲域名 | 韩国Namu Wiki
+instiz.net:443#亚洲域名 | 韩国Instiz
+theqoo.net:443#亚洲域名 | 韩国TheQoo
+ridibooks.com:443#亚洲域名 | 韩国Ridibooks
+arca.live:443#亚洲域名 | 韩国Arca Live
+mt.co.kr:443#亚洲域名 | 韩国每日经济
+cgv.co.kr:443#亚洲域名 | 韩国CGV
+airbusan.com:443#亚洲域名 | 韩国釜山航空
+29cm.co.kr:443#亚洲域名 | 韩国29CM
+seoulbeats.com:443#亚洲域名 | 韩国Seoulbeats
+hancinema.net:443#亚洲域名 | 韩国HanCinema
+newsis.com:443#亚洲域名 | 韩国纽西斯通讯社
+byline.network:443#亚洲域名 | 韩国Byline Network
+
+# 德国
+ikea.de:443#欧洲域名 | 德国宜家
+aboutyou.de:443#欧洲域名 | 德国ABOUT YOU
+thalia.de:443#欧洲域名 | 德国Thalia
+wiwo.de:443#欧洲域名 | 德国经济周刊
+weltbild.de:443#欧洲域名 | 德国Weltbild
+boerse.de:443#欧洲域名 | 德国Börse.de
+handelsblatt.com:443#欧洲域名 | 德国商报
+momox.de:443#欧洲域名 | 德国momox
+mediamarkt.de:443#欧洲域名 | 德国MediaMarkt
+cyberport.de:443#欧洲域名 | 德国Cyberport
+conrad.de:443#欧洲域名 | 德国Conrad
+quoka.de:443#欧洲域名 | 德国Quoka
+caseking.de:443#欧洲域名 | 德国Caseking
+saturn.de:443#欧洲域名 | 德国Saturn
+alternate.de:443#欧洲域名 | 德国Alternate
+deichmann.com:443#欧洲域名 | 德国Deichmann
+goertz.de:443#欧洲域名 | 德国Görtz
+lieferando.de:443#欧洲域名 | 德国Lieferando
+galeria.de:443#欧洲域名 | 德国Galeria
+peek-cloppenburg.de:443#欧洲域名 | 德国Peek & Cloppenburg
+
+# 英国
+asda.com:443#欧洲域名 | 英国Asda
+autotrader.co.uk:443#欧洲域名 | 英国AutoTrader
+just-eat.co.uk:443#欧洲域名 | 英国Just Eat
+vodafone.co.uk:443#欧洲域名 | 英国Vodafone
+currys.co.uk:443#欧洲域名 | 英国Currys
+deliveroo.co.uk:443#欧洲域名 | 英国Deliveroo
+ikea.co.uk:443#欧洲域名 | 英国宜家
+moneysupermarket.com:443#欧洲域名 | 英国MoneySuperMarket
+confused.com:443#欧洲域名 | 英国Confused.com
+santander.co.uk:443#欧洲域名 | 英国Santander
+admiral.com:443#欧洲域名 | 英国Admiral
+starlingbank.com:443#欧洲域名 | 英国Starling Bank
+revolut.com:443#欧洲域名 | 英国Revolut
+wise.com:443#欧洲域名 | 英国Wise
+london.gov.uk:443#欧洲域名 | 英国伦敦市政府
+tfl.gov.uk:443#欧洲域名 | 英国伦敦交通局
+visitlondon.com:443#欧洲域名 | 英国伦敦旅游
+english-heritage.org.uk:443#欧洲域名 | 英国英格兰遗产委员会
+britishmuseum.org:443#欧洲域名 | 英国大英博物馆
+economist.com:443#欧洲域名 | 英国经济学人
