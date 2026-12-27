@@ -174,6 +174,94 @@ jamieoliver.com:443#欧洲域名 | 英国Jamie Oliver博客
 britishmuseum.org:443#欧洲域名 | 英国大英博物馆
 economist.com:443#欧洲域名 | 英国经济学人
 
+# 法国（20）
+20minutes.fr:443#欧洲域名 | 法国20分钟
+allocine.fr:443#欧洲域名 | 法国AlloCiné
+aufeminin.com:443#欧洲域名 | 法国Aufeminin
+but.fr:443#欧洲域名 | 法国BUT
+cdiscount.com:443#欧洲域名 | 法国Cdiscount
+celio.com:443#欧洲域名 | 法国Celio
+cheriefm.fr:443#欧洲域名 | 法国Chérie FM
+conforama.fr:443#欧洲域名 | 法国Conforama
+cultura.fr:443#欧洲域名 | 法国Cultura
+decathlon.fr:443#欧洲域名 | 法国迪卡侬
+doctissimo.fr:443#欧洲域名 | 法国Doctissimo
+etam.com:443#欧洲域名 | 法国Etam
+europe1.fr:443#欧洲域名 | 法国Europe 1
+jeuxvideo.com:443#欧洲域名 | 法国Jeuxvideo
+marmiton.org:443#欧洲域名 | 法国Marmiton
+norauto.fr:443#欧洲域名 | 法国Norauto
+nostalgie.fr:443#欧洲域名 | 法国Nostalgie
+pimkie.fr:443#欧洲域名 | 法国Pimkie
+veepee.fr:443#欧洲域名 | 法国Veepee
+maisonsdumonde.com:443#欧洲域名 | 法国Maisons du Monde
+
+# 荷兰（20）
+telegraaf.nl:443#欧洲域名 | 荷兰电讯报
+action.com:443#欧洲域名 | 荷兰Action
+wehkamp.nl:443#欧洲域名 | 荷兰Wehkamp
+vanharen.nl:443#欧洲域名 | 荷兰Van Haren
+domino.nl:443#欧洲域名 | 荷兰Domino's
+thuisbezorgd.nl:443#欧洲域名 | 荷兰Thuisbezorgd
+newyorkpizza.nl:443#欧洲域名 | 荷兰New York Pizza
+hunkemoller.nl:443#欧洲域名 | 荷兰Hunkemöller
+swisssense.nl:443#欧洲域名 | 荷兰Swiss Sense
+plein.nl:443#欧洲域名 | 荷兰Plein
+ziengs.nl:443#欧洲域名 | 荷兰Ziengs
+beterbed.nl:443#欧洲域名 | 荷兰Beter Bed
+flinders.nl:443#欧洲域名 | 荷兰Flinders
+fonq.nl:443#欧洲域名 | 荷兰Fonq
+artis.nl:443#欧洲域名 | 荷兰Artis
+prorail.nl:443#欧洲域名 | 荷兰ProRail
+waternet.nl:443#欧洲域名 | 荷兰Waternet
+groupon.nl:443#欧洲域名 | 荷兰Groupon
+vakantieveilingen.nl:443#欧洲域名 | 荷兰VakantieVeilingen
+tix.nl:443#欧洲域名 | 荷兰Tix
+
+# 加拿大（20）
+macleans.ca:443#美洲域名 | 加拿大Maclean's
+simons.ca:443#美洲域名 | 加拿大Simons
+staples.ca:443#美洲域名 | 加拿大Staples
+indigo.ca:443#美洲域名 | 加拿大Indigo
+aritzia.com:443#美洲域名 | 加拿大Aritzia
+wayfair.ca:443#美洲域名 | 加拿大Wayfair
+roots.com:443#美洲域名 | 加拿大Roots
+clio.com:443#美洲域名 | 加拿大Clio
+chapters.indigo.ca:443#美洲域名 | 加拿大Chapters Indigo
+petro-canada.ca:443#美洲域名 | 加拿大Petro-Canada
+sunoco.ca:443#美洲域名 | 加拿大Sunoco
+ratehub.ca:443#美洲域名 | 加拿大Ratehub
+wealthsimple.com:443#美洲域名 | 加拿大Wealthsimple
+questrade.com:443#美洲域名 | 加拿大Questrade
+muji.ca:443#美洲域名 | 加拿大MUJI
+nowtoronto.com:443#美洲域名 | 加拿大Now Toronto
+publicmobile.ca:443#美洲域名 | 加拿大Public Mobile
+telus.com:443#美洲域名 | 加拿大Telus
+koodo.com:443#美洲域名 | 加拿大Koodo
+thebodyshop.ca:443#美洲域名 | 加拿大The Body Shop
+
+# 巴西（20）
+olx.com.br:443#美洲域名 | 巴西OLX
+bb.com.br:443#美洲域名 | 巴西银行
+c6bank.com.br:443#美洲域名 | 巴西C6 Bank
+reclameaqui.com.br:443#美洲域名 | 巴西Reclame Aqui
+adrenaline.com.br:443#美洲域名 | 巴西Adrenaline
+olhardigital.com.br:443#美洲域名 | 巴西Olhar Digital
+havaianas.com.br:443#美洲域名 | 巴西Havaianas
+rappi.com.br:443#美洲域名 | 巴西Rappi
+ifood.com.br:443#美洲域名 | 巴西iFood
+schutz.com.br:443#美洲域名 | 巴西Schutz
+arezzo.com.br:443#美洲域名 | 巴西Arezzo
+atarde.com.br:443#美洲域名 | 巴西A Tarde
+brasil247.com:443#美洲域名 | 巴西Brasil 247
+caras.com.br:443#美洲域名 | 巴西Caras
+contigo.com.br:443#美洲域名 | 巴西Contigo
+gazetaonline.com.br:443#美洲域名 | 巴西Gazeta Online
+lance.com.br:443#美洲域名 | 巴西Lance
+zapimoveis.com.br:443#美洲域名 | 巴西ZAP Imóveis
+viva.com.br:443#美洲域名 | 巴西Viva
+vivareal.com.br:443#美洲域名 | 巴西VivaReal
+
 # 其它
 ln.edu.hk:443#教育域名 | 岭南大学
 www.ntu.edu.sg:443#教育域名 | 南洋理工
