@@ -221,24 +221,25 @@ tix.nl:443#欧洲域名 | 荷兰Tix
 # 加拿大（20）
 macleans.ca:443#美洲域名 | 加拿大Maclean's
 simons.ca:443#美洲域名 | 加拿大Simons
-staples.ca:443#美洲域名 | 加拿大Staples
-indigo.ca:443#美洲域名 | 加拿大Indigo
 aritzia.com:443#美洲域名 | 加拿大Aritzia
-wayfair.ca:443#美洲域名 | 加拿大Wayfair
-roots.com:443#美洲域名 | 加拿大Roots
-clio.com:443#美洲域名 | 加拿大Clio
-chapters.indigo.ca:443#美洲域名 | 加拿大Chapters Indigo
 petro-canada.ca:443#美洲域名 | 加拿大Petro-Canada
-sunoco.ca:443#美洲域名 | 加拿大Sunoco
 ratehub.ca:443#美洲域名 | 加拿大Ratehub
-wealthsimple.com:443#美洲域名 | 加拿大Wealthsimple
-questrade.com:443#美洲域名 | 加拿大Questrade
 muji.ca:443#美洲域名 | 加拿大MUJI
 nowtoronto.com:443#美洲域名 | 加拿大Now Toronto
-publicmobile.ca:443#美洲域名 | 加拿大Public Mobile
-telus.com:443#美洲域名 | 加拿大Telus
 koodo.com:443#美洲域名 | 加拿大Koodo
 thebodyshop.ca:443#美洲域名 | 加拿大The Body Shop
+ohsheglows.com:443#美洲域名 | 加拿大Oh She Glows
+jillianharris.com:443#美洲域名 | 加拿大Jillian Harris
+mommygearest.com:443#美洲域名 | 加拿大Mommy Gearest
+mayahoodblog.com:443#美洲域名 | 加拿大Mayahood
+pintsizepilot.com:443#美洲域名 | 加拿大Pint Size Pilot
+theaugustdiaries.com:443#美洲域名 | 加拿大The August Diaries
+lifewithaco.com:443#美洲域名 | 加拿大Life with A.Co
+monikahibbs.com:443#美洲域名 | 加拿大Monika Hibbs
+torontonewmom.com:443#美洲域名 | 加拿大Toronto New Mom
+kitchenfrau.com:443#美洲域名 | 加拿大Kitchen Frau
+baconismagic.ca:443#美洲域名 | 加拿大Bacon Is Magic
+funkyjunkinteriors.net:443#美洲域名 | 加拿大Funky Junk Interiors
 
 # 巴西（20）
 olx.com.br:443#美洲域名 | 巴西OLX
