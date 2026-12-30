@@ -88,25 +88,29 @@ kinokuniya.com.sg:443#亚洲域名 | 新加坡纪伊国屋书店
 
 # 台湾（20）
 104.com.tw:443#亚洲域名 | 台湾104人力银行
-womany.net:443#亚洲域名 | 台湾女人迷
-dcard.tw:443#亚洲域名 | 台湾Dcard
 niusnews.com:443#亚洲域名 | 台湾妞新闻
 mamibuy.com.tw:443#亚洲域名 | 台湾妈妈宝宝
 chinatimes.com:443#亚洲域名 | 台湾中国时报
-ftv.com.tw:443#亚洲域名 | 台湾民视
 babyhome.com.tw:443#亚洲域名 | 台湾BabyHome
 goodinfo.tw:443#亚洲域名 | 台湾Goodinfo
-wantgoo.com:443#亚洲域名 | 台湾玩股网
-gamer.com.tw:443#亚洲域名 | 台湾巴哈姆特
 cheers.com.tw:443#亚洲域名 | 台湾Cheers快乐工作人
 yam.com:443#亚洲域名 | 台湾蕃薯藤
 popdaily.com.tw:443#亚洲域名 | 台湾波波黛莉
-upmedia.mg:443#亚洲域名 | 台湾上报
-classic-blog.udn.com:443#亚洲域名 | 台湾UDN部落格
-ivonblog.com:443#亚洲域名 | 台湾Ivon的部落格
 anniequeentraveldiary.com:443#亚洲域名 | 台湾安妮王旅行记
 travel.taipei:443#亚洲域名 | 台湾台北旅游网
 icook.tw:443#亚洲域名 | 台湾iCook 爱料理
+kocpc.com.tw:443#亚洲域名 | 台湾电脑王阿达
+steachs.com:443#亚洲域名 | 台湾就是教不落
+ksk.tw:443#亚洲域名 | 台湾凯子凯
+icecreamcat.tw:443#亚洲域名 | 台湾冰淇淋猫
+bunnyann.tw:443#亚洲域名 | 台湾小兔bunnyann
+journey.tw:443#亚洲域名 | 台湾旅行图中
+decing.tw:443#亚洲域名 | 台湾decing热血
+nash.tw:443#亚洲域名 | 台湾Nash神之领域
+bigsharkgogogo.tw:443#亚洲域名 | 台湾鲨鱼大口咬
+tenjo.tw:443#亚洲域名 | 台湾周花花
+bearlovefood.com:443#亚洲域名 | 台湾贪吃鬼熊熊
+tisshuang.com:443#亚洲域名 | 台湾TISS玩味食尚
 
 # 韩国（20）
 musinsa.com:443#亚洲域名 | 韩国MUSINSA
