@@ -177,26 +177,26 @@ britishmuseum.org:443#欧洲域名 | 英国大英博物馆
 economist.com:443#欧洲域名 | 英国经济学人
 
 # 法国（20）
-20minutes.fr:443#欧洲域名 | 法国20分钟
-allocine.fr:443#欧洲域名 | 法国AlloCiné
 aufeminin.com:443#欧洲域名 | 法国Aufeminin
-but.fr:443#欧洲域名 | 法国BUT
-cdiscount.com:443#欧洲域名 | 法国Cdiscount
-celio.com:443#欧洲域名 | 法国Celio
 cheriefm.fr:443#欧洲域名 | 法国Chérie FM
 conforama.fr:443#欧洲域名 | 法国Conforama
 cultura.fr:443#欧洲域名 | 法国Cultura
-decathlon.fr:443#欧洲域名 | 法国迪卡侬
 doctissimo.fr:443#欧洲域名 | 法国Doctissimo
-etam.com:443#欧洲域名 | 法国Etam
-europe1.fr:443#欧洲域名 | 法国Europe 1
-jeuxvideo.com:443#欧洲域名 | 法国Jeuxvideo
 marmiton.org:443#欧洲域名 | 法国Marmiton
-norauto.fr:443#欧洲域名 | 法国Norauto
 nostalgie.fr:443#欧洲域名 | 法国Nostalgie
 pimkie.fr:443#欧洲域名 | 法国Pimkie
-veepee.fr:443#欧洲域名 | 法国Veepee
-maisonsdumonde.com:443#欧洲域名 | 法国Maisons du Monde
+korben.info:443#欧洲域名 | 法国Korben
+www.hervecuisine.com:443#欧洲域名 | 法国Hervé Cuisine
+menace-theoriste.fr:443#欧洲域名 | 法国La Menace Théoriste
+www.investisseurs-heureux.fr:443#欧洲域名 | 法国Les Investisseurs Heureux
+theosanson.fr:443#欧洲域名 | 法国Altitude Esprit
+www.actimania.fr:443#欧洲域名 | 法国Actimania
+www.atelierfratelli.fr:443#欧洲域名 | 法国Atelier Fratelli
+www.motoraxess.com:443#欧洲域名 | 法国Motoraxess
+www.touyou.fr:443#欧洲域名 | 法国Touyou
+www.clanfree.net:443#欧洲域名 | 法国clanfree
+www.1mamanblogueuse.com:443#欧洲域名 | 法国1 maman blogueuse
+esso-kart.com:443#欧洲域名 | 法国Esso Kart
 
 # 荷兰（20）
 telegraaf.nl:443#欧洲域名 | 荷兰电讯报
