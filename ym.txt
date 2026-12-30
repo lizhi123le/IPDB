@@ -99,8 +99,6 @@ popdaily.com.tw:443#亚洲域名 | 台湾波波黛莉
 anniequeentraveldiary.com:443#亚洲域名 | 台湾安妮王旅行记
 travel.taipei:443#亚洲域名 | 台湾台北旅游网
 icook.tw:443#亚洲域名 | 台湾iCook 爱料理
-kocpc.com.tw:443#亚洲域名 | 台湾电脑王阿达
-steachs.com:443#亚洲域名 | 台湾就是教不落
 ksk.tw:443#亚洲域名 | 台湾凯子凯
 icecreamcat.tw:443#亚洲域名 | 台湾冰淇淋猫
 bunnyann.tw:443#亚洲域名 | 台湾小兔bunnyann
