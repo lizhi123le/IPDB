@@ -18,10 +18,7 @@ bbltech.com:443#亚洲域名 | 香港Babelland科技博客
 lookdiary.com.hk:443#亚洲域名 | 香港Lookdiary
 www.mings.hk:443#亚洲域名 | 香港MING'S
 www.spacious.hk:443#亚洲域名 | 香港千居Spacious
-www.healthymatters.com.hk:443#亚洲域名 | 香港Healthy Matters
 hongkongmoms.com.hk:443#亚洲域名 | 香港Hong Kong Moms
-christingc.com:443#亚洲域名 | 香港Christing C.
-hungryhongkong.net:443#亚洲域名 | 香港Hungry Hong Kong
 thehkhub.com:443#亚洲域名 | 香港The HK Hub
 www.liv-magazine.com:443#亚洲域名 | 香港Liv Magazine
 www.sassyhongkong.com:443#亚洲域名 | 香港Sassy Hong Kong
