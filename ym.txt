@@ -244,15 +244,10 @@ baconismagic.ca:443#美洲域名 | 加拿大Bacon Is Magic
 funkyjunkinteriors.net:443#美洲域名 | 加拿大Funky Junk Interiors
 
 # 巴西（20）
-olx.com.br:443#美洲域名 | 巴西OLX
-bb.com.br:443#美洲域名 | 巴西银行
-c6bank.com.br:443#美洲域名 | 巴西C6 Bank
 reclameaqui.com.br:443#美洲域名 | 巴西Reclame Aqui
 adrenaline.com.br:443#美洲域名 | 巴西Adrenaline
 olhardigital.com.br:443#美洲域名 | 巴西Olhar Digital
 havaianas.com.br:443#美洲域名 | 巴西Havaianas
-rappi.com.br:443#美洲域名 | 巴西Rappi
-ifood.com.br:443#美洲域名 | 巴西iFood
 schutz.com.br:443#美洲域名 | 巴西Schutz
 arezzo.com.br:443#美洲域名 | 巴西Arezzo
 atarde.com.br:443#美洲域名 | 巴西A Tarde
@@ -261,9 +256,14 @@ caras.com.br:443#美洲域名 | 巴西Caras
 contigo.com.br:443#美洲域名 | 巴西Contigo
 gazetaonline.com.br:443#美洲域名 | 巴西Gazeta Online
 lance.com.br:443#美洲域名 | 巴西Lance
-zapimoveis.com.br:443#美洲域名 | 巴西ZAP Imóveis
 viva.com.br:443#美洲域名 | 巴西Viva
-vivareal.com.br:443#美洲域名 | 巴西VivaReal
+viajenaviagem.com:443#美洲域名 | 巴西Viaje na Viagem
+diolinux.com.br:443#美洲域名 | 巴西Diolinux
+garotasestupidas.com:443#美洲域名 | 巴西Garotas Estúpidas
+mepoupe.com:443#美洲域名 | 巴西Me Poupe!
+depoisdosquinze.com:443#美洲域名 | 巴西Depois dos Quinze
+edivaldobrito.com.br:443#美洲域名 | 巴西Blog do Edivaldo
+thassianaves.com:443#美洲域名 | 巴西Thássia Naves
 
 # 其它
 ln.edu.hk:443#教育域名 | 岭南大学
