@@ -1,24 +1,31 @@
-# 香港（20）
+# 香港（27）
 on.cc:443#亚洲域名 | 香港东网
-orientaldaily.on.cc:443#亚洲域名 | 香港东方日报
 gotrip.hk:443#亚洲域名 | 香港Gotrip
 menclub.hk:443#亚洲域名 | 香港Menclub
 eastweek.com.hk:443#亚洲域名 | 香港东周刊
 easttouch.com.hk:443#亚洲域名 | 香港东TOUCH
 sundaykiss.com:443#亚洲域名 | 香港Sunday Kiss
-uwants.com:443#亚洲域名 | 香港Uwants
-baby-kingdom.com:443#亚洲域名 | 香港亲王国
 elle.com.hk:443#亚洲域名 | 香港ELLE
 cosmopolitan.com.hk:443#亚洲域名 | 香港Cosmopolitan
-www.ulifestyle.com.hk:443#亚洲域名 | 香港U Lifestyle
 mamidaily.com:443#亚洲域名 | 香港妈咪Daily
 hkairport.com:443#亚洲域名 | 香港国际机场
 weekendhk.com:443#亚洲域名 | 香港新假期
 deliveroo.com.hk:443#亚洲域名 | 香港Deliveroo
 foodpanda.com.hk:443#亚洲域名 | 香港foodpanda
 sasa.com:443#亚洲域名 | 香港莎莎
-inmediahk.net:443#亚洲域名 | 香港独立媒体
 hkepc.com:443#亚洲域名 | 香港HKEPC
+bbltech.com:443#亚洲域名 | 香港Babelland科技博客
+lookdiary.com.hk:443#亚洲域名 | 香港Lookdiary
+www.mings.hk:443#亚洲域名 | 香港MING'S
+www.spacious.hk:443#亚洲域名 | 香港千居Spacious
+www.healthymatters.com.hk:443#亚洲域名 | 香港Healthy Matters
+hongkongmoms.com.hk:443#亚洲域名 | 香港Hong Kong Moms
+christingc.com:443#亚洲域名 | 香港Christing C.
+hungryhongkong.net:443#亚洲域名 | 香港Hungry Hong Kong
+thehkhub.com:443#亚洲域名 | 香港The HK Hub
+www.liv-magazine.com:443#亚洲域名 | 香港Liv Magazine
+www.sassyhongkong.com:443#亚洲域名 | 香港Sassy Hong Kong
+www.hongkonghustle.com:443#亚洲域名 | 香港Hong Kong Hustle
 
 # 日本（20）
 zenn.dev:443#亚洲域名 | 日本Zenn
